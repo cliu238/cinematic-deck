@@ -1,0 +1,18 @@
+{
+  "title": "示例演示",
+  "lang": "zh",
+  "output": "dist/demo.html",
+  "sound": true,
+  "fonts": [],
+  "roles": {
+    "display": "system",
+    "body": "system",
+    "serif": "system",
+    "mono": "system"
+  },
+  "post": {
+    "bloom": 0.35,
+    "grain": 0.035,
+    "vignette": 0.25
+  }
+}

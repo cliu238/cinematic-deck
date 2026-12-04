@@ -1,0 +1,13 @@
+{
+  "name": "cinematic-deck-skill",
+  "private": true,
+  "license": "MIT",
+  "repository": "github:cliu238/cinematic-deck",
+  "type": "module",
+  "description": "Engine and tooling for single-file cinematic WebGL slide decks",
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.65.2",
+    "three": "0.187.0"
+  }
+}
